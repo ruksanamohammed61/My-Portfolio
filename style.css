@@ -1,0 +1,74 @@
+body{
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background: #f2f2f2;
+}
+
+header{
+    background: blue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+img{
+    border-radius: 50%;
+    
+}
+section{
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.resume-section{
+    text-align: center;
+    margin-top: 20px;
+}
+h2{
+    color:blue;
+}
+
+
+.btn-resume {
+    background-color: blue !important; 
+    color: white !important;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-resume:hover {
+    background-color: darkblue !important;
+    cursor: pointer;
+}
+
+
+   
+
+
+
+
+
+
+
+ 
+
+
+    
+    
+
+
+
+    
+    
+    ;
+}
+
+}
+
+
+
